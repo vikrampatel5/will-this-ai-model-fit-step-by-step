@@ -1,0 +1,19 @@
+[project]
+name = "fitcheck"
+version = "0.1.0"
+description = "Will this AI model fit on your laptop? Memory maths, step by step (TheVectorForge companion kit)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Vikram Patel" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["fitcheck"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
